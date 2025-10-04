@@ -1,0 +1,100 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Design Homepage.",
+      "description": "Create a clean, responsive homepage layout using Tailwind CSS",
+      "dueDate": "24-10-25",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": "2",
+      "title": "Implement Login",
+      "description": "Set up JWT authentication and login flow",
+      "dueDate": "",
+      "priority": "Medium",
+      "status": "Completed"
+    },
+    {
+      "id": "3",
+      "title": "Fix API Errors",
+      "description": "Debug and fix failing API requests in the report page",
+      "dueDate": "2025-10-05",
+      "priority": "High",
+      "status": "Completed"
+    },
+    {
+      "id": "4",
+      "title": "Write Documentation",
+      "description": "Add proper documentation for Redux setup and folder structure",
+      "dueDate": "",
+      "priority": "Low",
+      "status": "Pending"
+    },
+    {
+      "id": "5",
+      "title": "Add User Profile Page",
+      "description": "Implement a user profile page with edit form using React Hook Form + Yup",
+      "dueDate": "15-10-25",
+      "priority": "High",
+      "status": "In Progress"
+    },
+    {
+      "id": "6",
+      "title": "Optimize Dashboard",
+      "description": "Improve dashboard performance and add charts using Recharts",
+      "dueDate": "20-10-25",
+      "priority": "Low",
+      "status": "Pending"
+    },
+    {
+      "id": "7",
+      "title": "Dark Mode Support",
+      "description": "Implement dark mode toggle using Tailwind’s dark variant",
+      "dueDate": "25-10-25",
+      "priority": "Medium",
+      "status": "Pending"
+    },
+    {
+      "id": "8",
+      "title": "Deploy to Vercel",
+      "description": "Deploy the app to Vercel and test API endpoints",
+      "dueDate": "23-10-25",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": "127e",
+      "status": "Pending",
+      "priority": "Low",
+      "dueDate": "22-10-25",
+      "description": "implement dashboard design",
+      "title": "dashboard design"
+    },
+    {
+      "id": "1c36",
+      "status": "Pending",
+      "priority": "Medium",
+      "dueDate": "23-10-25",
+      "description": "new ecommerce project",
+      "title": "new project"
+    },
+    {
+      "id": "6",
+      "status": "Pending",
+      "priority": "Low",
+      "dueDate": "20-10-25",
+      "description": "Improve dashboard performance and add charts using Recharts",
+      "title": "Optimize Dashboard"
+    },
+    {
+      "id": "0751",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "23-10-25",
+      "description": "whole project package update",
+      "title": "package update"
+    }
+  ]
+}
